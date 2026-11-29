@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="app-id" content="ttukttak-card"><script>(function(){var p=location.pathname;if(/github\.io$/.test(location.hostname)&&p.indexOf("/ttukttak-card/")!==0){try{window.stop()}catch(e){}document.documentElement.innerHTML="<body style='font:16px sans-serif;padding:28px;background:#FFF6F0;color:#3B3440;line-height:1.6'><h2 style='color:#C9577A'>파일이 다른 저장소에 올라갔어요</h2><p>이 파일은 <b>뚝딱카드(ttukttak-card)</b>용이에요.<br>지금 주소: "+p+"</p><p>올린 파일을 지우고 그 앱의 파일로 다시 올려 주세요.</p></body>"}})();</script><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" href="icon-192.png?v=2"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="뚝딱카드"><meta name="description" content="사진 콜라주와 말씀 카드를 폰에서 뚝딱 만드는 앱">
+<html lang="ko"><head><meta charset="utf-8"><meta name="app-id" content="ttukttak-card"><script>
+(function(){var ua=navigator.userAgent;if(!/KAKAOTALK/i.test(ua))return;var u=new URL(location.href);if(u.searchParams.get('from')==='kakao')return;u.searchParams.set('from','kakao');var t=u.href;
+if(/Android/i.test(ua)){location.href='intent://'+t.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(t)+';end';}
+else if(/iPhone|iPad|iPod/i.test(ua)){location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(t);}})();
+</script><script>(function(){var p=location.pathname;if(/github\.io$/.test(location.hostname)&&p.indexOf("/ttukttak-card/")!==0){try{window.stop()}catch(e){}document.documentElement.innerHTML="<body style='font:16px sans-serif;padding:28px;background:#FFF6F0;color:#3B3440;line-height:1.6'><h2 style='color:#C9577A'>파일이 다른 저장소에 올라갔어요</h2><p>이 파일은 <b>뚝딱카드(ttukttak-card)</b>용이에요.<br>지금 주소: "+p+"</p><p>올린 파일을 지우고 그 앱의 파일로 다시 올려 주세요.</p></body>"}})();</script><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" href="icon-192.png?v=2"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="뚝딱카드"><meta name="description" content="사진 콜라주와 말씀 카드를 폰에서 뚝딱 만드는 앱">
 <title>뚝딱카드</title>
 <meta name="theme-color" content="#FFF6F0">
 <style>
@@ -2331,7 +2335,7 @@ $('pvb').onclick=async()=>{if(S.editing)closeEd();let txt='';try{if(navigator.cl
   if(txt&&pvParse(txt))pvApply(txt);else pvBox(txt)};
 
 /* ========== 앱(PWA): 설치 · 업데이트 · 자동 저장 · 최근 작업 ========== */
-const APP_V='38',NOTES="작업 저장이 더 꼼꼼해졌어요\n· 배경색·글꼴·글씨 색·위치만 바꿔도 최근 작업에 저장돼요\n· 마지막 스티커를 지운 것도 저장돼요\n· [바꾸기] 중에 인터넷이 끊겨도 지금 판을 그대로 쓸 수 있어요\n· 카드를 고치는 중에는 새 판으로 바뀌지 않고, 다 고치고 나가면 바뀌어요",LSK='ttukttak-card';
+const APP_V='39',NOTES="카카오톡에서 열어도 바로 설치할 수 있어요\n· 카카오톡에서 주소를 누르면 크롬(안드로이드)·사파리(아이폰)로 바로 넘어가요\n· 넘어간 화면에서 홈 화면에 설치하면 돼요",LSK='ttukttak-card';
 document.addEventListener('DOMContentLoaded',()=>{const v=document.getElementById('verL');if(v)v.textContent='뚝딱카드 v'+APP_V});
 const UA=navigator.userAgent,isIOS=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),isSamsung=/SamsungBrowser/i.test(UA);
 const inApp=/KAKAOTALK|NAVER\(|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|BAND\/|everytimeApp|KAKAOSTORY/i.test(UA)||(isIOS&&/CriOS|FxiOS|EdgiOS/.test(UA));
