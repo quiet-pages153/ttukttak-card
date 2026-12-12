@@ -1162,6 +1162,12 @@ cv('아치 아래로',200,96,'God is Love',FN.Luck,26,2,{a:[100,-42,108,142,38]}
 cv('동그라미',140,140,'HAPPY DAY ♥ HAPPY DAY ♥ ',FN.Luck,21,0,{a:[70,70,50,-90,270],close:1},{c:C.blue,bg:()=>sp(70,70,16,C.yellow)});
 cv('물결',220,72,'오늘도 감사해요','Jalnan',22,3,{w:[8,212,42,12,204]},{c:'#17A398'});
 cv('반원 띠',200,108,'GOOD VIBES',FN.Luck,18,3,{a:[100,100,62,180,360]},{m:C.yellow,tc:C.ink,bg:m=>`<path d="M16 100a84 84 0 0 1 168 0h-30a54 54 0 0 0-108 0z" fill="${m}"/>`});
+// v41 말씀 텍스트 추가 (src/add41_txt.py) — 번호가 밀리지 않게 맨 끝에
+[["Be still, and know\nthat I am God", "DMSerif", "#5B4A8A", "", 28, "가만히 있어 내가 하나님 됨을 알지어다", "시편 46:10"], ["This is the day\nthe Lord has made", "Dancing", "#E07A5F", "sun", 32, "이날은 주님이 정하신 날", "시편 118:24"], ["I can do all things\nthrough Christ", "DMSerif", "#3F6FA8", "", 28, "내게 능력 주시는 자 안에서 모든 것을 할 수 있다", "빌립보서 4:13"], ["Love never fails", "GVibes", "#C9577A", "heart", 42, "사랑은 결코 떨어지지 않는다", "고린도전서 13:8"], ["Rejoice always", "Pacifico", "#E05780", "spark", 34, "항상 기뻐하라", "데살로니가전서 5:16"], ["Pray without ceasing", "Dancing", "#8C5A3C", "", 32, "쉬지 말고 기도하라", "데살로니가전서 5:17"], ["Give thanks\nin all circumstances", "DMSerif", "#4E8A6E", "flower", 28, "범사에 감사하라", "데살로니가전서 5:18"], ["Your word is a lamp\nto my feet", "DMSerif", "#B8862E", "", 28, "주의 말씀은 내 발에 등이요", "시편 119:105"], ["Fear not,\nfor I am with you", "Dancing", "#3F6FA8", "dove", 32, "두려워 말라 내가 너와 함께 함이라", "이사야 41:10"], ["Be strong\nand courageous", "Shrikhand", "#E07A5F", "", 30, "강하고 담대하라", "여호수아 1:9"], ["With God all things\nare possible", "GVibes", "#7E63D9", "spark", 38, "하나님으로서는 다 할 수 있다", "마태복음 19:26"], ["God is faithful", "DMSerif", "#8C5A3C", "", 32, "하나님은 신실하시다", "고린도전서 10:13"], ["Love one another", "Pacifico", "#E05780", "heart", 32, "서로 사랑하라", "요한복음 13:34"], ["Peace be with you", "Dancing", "#17A398", "dove", 34, "너희에게 평강이 있을지어다", "요한복음 20:21"], ["The joy of the Lord\nis your strength", "DMSerif", "#B8862E", "sun", 28, "주님을 기뻐하는 것이 너희의 힘", "느헤미야 8:10"], ["Seek first\nthe kingdom of God", "DMSerif", "#5B4A8A", "", 28, "먼저 그의 나라와 그의 의를 구하라", "마태복음 6:33"], ["I am the way,\nthe truth, and the life", "Dancing", "#3F6FA8", "", 30, "내가 곧 길이요 진리요 생명이니", "요한복음 14:6"], ["Abide in me", "GVibes", "#4E8A6E", "flower", 44, "내 안에 거하라", "요한복음 15:4"], ["Walk by faith,\nnot by sight", "Dancing", "#8C5A3C", "", 32, "믿음으로 행하고 보는 것으로 행하지 않는다", "고린도후서 5:7"], ["Cast all your cares\non Him", "DMSerif", "#3F6FA8", "dove", 28, "너희 염려를 다 주께 맡기라", "베드로전서 5:7"], ["The Lord bless you\nand keep you", "GVibes", "#B8862E", "spark", 38, "주님이 네게 복을 주시고 너를 지키시기를", "민수기 6:24"], ["Emmanuel,\nGod with us", "DMSerif", "#C9577A", "spark", 32, "임마누엘, 하나님이 우리와 함께 계시다", "마태복음 1:23"], ["Wait on the Lord", "Dancing", "#5B4A8A", "", 34, "주님을 기다리라", "시편 27:14"], ["He is risen", "Shrikhand", "#E07A5F", "sun", 34, "그가 살아나셨다", "마태복음 28:6"], ["Joy to the world", "Pacifico", "#C9577A", "spark", 32, "기쁘다 구주 오셨네", "찬송"], ["Every good gift\nis from above", "DMSerif", "#4E8A6E", "spark", 28, "온갖 좋은 선물은 위로부터", "야고보서 1:17"], ["My grace is\nsufficient for you", "GVibes", "#7E63D9", "", 38, "내 은혜가 네게 족하다", "고린도후서 12:9"], ["Taste and see\nthat the Lord is good", "Dancing", "#E07A5F", "heart", 30, "주님의 선하심을 맛보아 알라", "시편 34:8"]]
+ .forEach(([t,f,c,dc,sz,mean,ref])=>L.push({g:'word',vs:1,n:t.replace(/\n/g,' '),t,f,c,dc,sz,mean,ref,faith:true}));
+// v41 성경 66권 영어 이름 (bk:1 → '성경 66권' 칸)
+[["Genesis", "DMSerif", "#5B4A8A", "", 34, "창세기", "성경 1번째 책"], ["Exodus", "GVibes", "#B8862E", "", 42, "출애굽기", "성경 2번째 책"], ["Leviticus", "Dancing", "#3F6FA8", "", 34, "레위기", "성경 3번째 책"], ["Numbers", "DMSerif", "#8C5A3C", "", 34, "민수기", "성경 4번째 책"], ["Deuteronomy", "GVibes", "#C9577A", "", 42, "신명기", "성경 5번째 책"], ["Joshua", "Dancing", "#4E8A6E", "", 34, "여호수아", "성경 6번째 책"], ["Judges", "DMSerif", "#5B4A8A", "", 34, "사사기", "성경 7번째 책"], ["Ruth", "GVibes", "#B8862E", "", 42, "룻기", "성경 8번째 책"], ["1 Samuel", "Dancing", "#3F6FA8", "", 34, "사무엘상", "성경 9번째 책"], ["2 Samuel", "DMSerif", "#8C5A3C", "", 34, "사무엘하", "성경 10번째 책"], ["1 Kings", "GVibes", "#C9577A", "", 42, "열왕기상", "성경 11번째 책"], ["2 Kings", "Dancing", "#4E8A6E", "", 34, "열왕기하", "성경 12번째 책"], ["1 Chronicles", "DMSerif", "#5B4A8A", "", 34, "역대상", "성경 13번째 책"], ["2 Chronicles", "GVibes", "#B8862E", "", 42, "역대하", "성경 14번째 책"], ["Ezra", "Dancing", "#3F6FA8", "", 34, "에스라", "성경 15번째 책"], ["Nehemiah", "DMSerif", "#8C5A3C", "", 34, "느헤미야", "성경 16번째 책"], ["Esther", "GVibes", "#C9577A", "", 42, "에스더", "성경 17번째 책"], ["Job", "Dancing", "#4E8A6E", "", 34, "욥기", "성경 18번째 책"], ["Psalms", "DMSerif", "#5B4A8A", "", 34, "시편", "성경 19번째 책"], ["Proverbs", "GVibes", "#B8862E", "", 42, "잠언", "성경 20번째 책"], ["Ecclesiastes", "Dancing", "#3F6FA8", "", 34, "전도서", "성경 21번째 책"], ["Song of Songs", "DMSerif", "#8C5A3C", "", 34, "아가", "성경 22번째 책"], ["Isaiah", "GVibes", "#C9577A", "", 42, "이사야", "성경 23번째 책"], ["Jeremiah", "Dancing", "#4E8A6E", "", 34, "예레미야", "성경 24번째 책"], ["Lamentations", "DMSerif", "#5B4A8A", "", 34, "예레미야애가", "성경 25번째 책"], ["Ezekiel", "GVibes", "#B8862E", "", 42, "에스겔", "성경 26번째 책"], ["Daniel", "Dancing", "#3F6FA8", "", 34, "다니엘", "성경 27번째 책"], ["Hosea", "DMSerif", "#8C5A3C", "", 34, "호세아", "성경 28번째 책"], ["Joel", "GVibes", "#C9577A", "", 42, "요엘", "성경 29번째 책"], ["Amos", "Dancing", "#4E8A6E", "", 34, "아모스", "성경 30번째 책"], ["Obadiah", "DMSerif", "#5B4A8A", "", 34, "오바댜", "성경 31번째 책"], ["Jonah", "GVibes", "#B8862E", "", 42, "요나", "성경 32번째 책"], ["Micah", "Dancing", "#3F6FA8", "", 34, "미가", "성경 33번째 책"], ["Nahum", "DMSerif", "#8C5A3C", "", 34, "나훔", "성경 34번째 책"], ["Habakkuk", "GVibes", "#C9577A", "", 42, "하박국", "성경 35번째 책"], ["Zephaniah", "Dancing", "#4E8A6E", "", 34, "스바냐", "성경 36번째 책"], ["Haggai", "DMSerif", "#5B4A8A", "", 34, "학개", "성경 37번째 책"], ["Zechariah", "GVibes", "#B8862E", "", 42, "스가랴", "성경 38번째 책"], ["Malachi", "Dancing", "#3F6FA8", "", 34, "말라기", "성경 39번째 책"], ["Matthew", "DMSerif", "#8C5A3C", "", 34, "마태복음", "성경 40번째 책"], ["Mark", "GVibes", "#C9577A", "", 42, "마가복음", "성경 41번째 책"], ["Luke", "Dancing", "#4E8A6E", "", 34, "누가복음", "성경 42번째 책"], ["John", "DMSerif", "#5B4A8A", "", 34, "요한복음", "성경 43번째 책"], ["Acts", "GVibes", "#B8862E", "", 42, "사도행전", "성경 44번째 책"], ["Romans", "Dancing", "#3F6FA8", "", 34, "로마서", "성경 45번째 책"], ["1 Corinthians", "DMSerif", "#8C5A3C", "", 34, "고린도전서", "성경 46번째 책"], ["2 Corinthians", "GVibes", "#C9577A", "", 42, "고린도후서", "성경 47번째 책"], ["Galatians", "Dancing", "#4E8A6E", "", 34, "갈라디아서", "성경 48번째 책"], ["Ephesians", "DMSerif", "#5B4A8A", "", 34, "에베소서", "성경 49번째 책"], ["Philippians", "GVibes", "#B8862E", "", 42, "빌립보서", "성경 50번째 책"], ["Colossians", "Dancing", "#3F6FA8", "", 34, "골로새서", "성경 51번째 책"], ["1 Thessalonians", "DMSerif", "#8C5A3C", "", 34, "데살로니가전서", "성경 52번째 책"], ["2 Thessalonians", "GVibes", "#C9577A", "", 42, "데살로니가후서", "성경 53번째 책"], ["1 Timothy", "Dancing", "#4E8A6E", "", 34, "디모데전서", "성경 54번째 책"], ["2 Timothy", "DMSerif", "#5B4A8A", "", 34, "디모데후서", "성경 55번째 책"], ["Titus", "GVibes", "#B8862E", "", 42, "디도서", "성경 56번째 책"], ["Philemon", "Dancing", "#3F6FA8", "", 34, "빌레몬서", "성경 57번째 책"], ["Hebrews", "DMSerif", "#8C5A3C", "", 34, "히브리서", "성경 58번째 책"], ["James", "GVibes", "#C9577A", "", 42, "야고보서", "성경 59번째 책"], ["1 Peter", "Dancing", "#4E8A6E", "", 34, "베드로전서", "성경 60번째 책"], ["2 Peter", "DMSerif", "#5B4A8A", "", 34, "베드로후서", "성경 61번째 책"], ["1 John", "GVibes", "#B8862E", "", 42, "요한일서", "성경 62번째 책"], ["2 John", "Dancing", "#3F6FA8", "", 34, "요한이서", "성경 63번째 책"], ["3 John", "DMSerif", "#8C5A3C", "", 34, "요한삼서", "성경 64번째 책"], ["Jude", "GVibes", "#C9577A", "", 42, "유다서", "성경 65번째 책"], ["Revelation", "Dancing", "#4E8A6E", "", 34, "요한계시록", "성경 66번째 책"]]
+ .forEach(([t,f,c,dc,sz,mean,ref])=>L.push({g:'word',vs:1,bk:1,n:t,t,f,c,dc,sz,mean,ref,faith:true}));
 L.DECO=DECO;return L})();
 // 길 위의 점: 촘촘히 찍어 두고 길이로 찾음
 function curPath(p){if(p._q)return p._q;const N=720,pt=[];for(let i=0;i<=N;i++){const u=i/N;if(p.a){const [cx,cy,r,a0,a1]=p.a,a=(a0+(a1-a0)*u)*Math.PI/180;pt.push([cx+r*Math.cos(a),cy+r*Math.sin(a)])}else{const [x0,x1,y0,A,lam]=p.w,x=x0+(x1-x0)*u;pt.push([x,y0-A*Math.sin(2*Math.PI*(x-x0)/lam)])}}
@@ -1430,7 +1436,7 @@ const GR=[['로즈→살구','#EBA0B6','#F7D2AE'],['베이지→로즈','#F2E4CC
  ['피치→분홍','#F9DCC8','#F2B8C6'],['아이보리→연분홍','#FBF6EC','#F6D3DC'],['연하늘→라벤더','#DCEBF5','#D9CEEC'],['크림→민트','#FBF3DC','#CFE8DC'],['연분홍→라일락','#F8DCE4','#D5C6EE'],['레몬→피치','#F6F0C4','#F7D9C4']];   // v25: 옅은 조합 6개 추가
 // 고르는 칸 순서(번호는 저장된 작업과 맞추려고 그대로). 색 대비가 센 4개(민트→버터 3 · 블루→노랑 5 · 보라→노랑 7 · 보라→민트 8)는 목록에서 뺌 — 예전 작업에서는 그대로 그려짐
 const GRO=[12,13,17,0,1,2,16,14,15,4,6,9,10,11];
-const PATS=['줄노트','모눈','점','리넨','코튼지','필름 그레인','스트라이프','가는 줄','체크','잔체크'];   // v32 테두리 무늬 3개 지움(모양 스티커·프레임으로 대신)   // v24 하트 무늬 지움(예전 작업은 바탕색만 남음)
+const PATS=['줄노트','모눈','점','리넨','코튼지','필름 그레인','스트라이프','가는 줄','체크','잔체크','잔별','눈송이','크라프트지'];   // v32 테두리 무늬 3개 지움(모양 스티커·프레임으로 대신)   // v24 하트 무늬 지움(예전 작업은 바탕색만 남음)
 const FONTS=[['Pret','프리텐다드',400,1.6],['NSerif','본명조',500,1.75],['PStory','푸어스토리',400,1.55],['Gowun','고운돋움',400,1.65],['PLBlack','페이퍼로지',400,1.4],['Jalnan','잘난체',400,1.4],
  ['Dancing','Dancing',400,1.4,'en'],['Pacifico','Pacifico',400,1.5,'en'],['Luckiest','Luckiest',400,1.3,'en'],['DMSerif','DM Serif',400,1.35,'en'],['AlfaSlab','Alfa Slab',400,1.35,'en'],['Shrikhand','Shrikhand',400,1.45,'en'],['Courier','Courier Prime',400,1.4,'en'],['GVibes','Great Vibes',400,1.45,'en'],
  ['PretM','프리텐다드 500',400,1.6],['PLMed','페이퍼로지 500',400,1.5],['NSerif6','본명조 600',400,1.75],['NSerif7','본명조 700',400,1.75],['Cookie','쿠키런',400,1.5],['Maple','메이플스토리',400,1.5],['GwModu','강원교육모두',400,1.55]];
@@ -1562,6 +1568,11 @@ function paintBg(c,W,H,b){
   if(b.p==='필름 그레인')grainP(c,W,H,dk?.3:.22,7,dc);
   if(b.p==='코튼지'){blotP(c,W,H,26,dk?.07:.06,3,dc);blotP(c,W,H,64,dk?.065:.055,5,dc);blotP(c,W,H,150,dk?.055:.045,11,dc);grainP(c,W,H,dk?.05:.035,9,dc)}
   if(b.p==='리넨'){const r=rnd(3);c.lineWidth=u*.5;for(let y=0;y<H;y+=u*1.6){c.strokeStyle=`rgba(${ink},${(.02+r()*.05)*k})`;c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}for(let x=0;x<W;x+=u*1.6){c.strokeStyle=`rgba(${ink},${(.015+r()*.04)*k})`;c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}}
+  if(b.p==='잔별'){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(0,0,0,.18)');g.addColorStop(1,'rgba(255,255,255,.05)');c.fillStyle=g;c.fillRect(0,0,W,H);   // v41 밤하늘: 작은 점 + 가끔 반짝 별
+    scatter(W,H,W/11,5,(x,y,r)=>{const t=r();c.fillStyle=`rgba(255,250,235,${.35+r()*.5})`;if(t<.12){const s=u*(2+r()*2.5);c.beginPath();c.moveTo(x,y-s);c.quadraticCurveTo(x,y,x+s,y);c.quadraticCurveTo(x,y,x,y+s);c.quadraticCurveTo(x,y,x-s,y);c.quadraticCurveTo(x,y,x,y-s);c.fill()}else{c.beginPath();c.arc(x,y,u*(.35+r()*.6),0,7);c.fill()}})}
+  if(b.p==='눈송이'){c.lineCap='round';const sw=dk?'255,255,255':'120,150,175';scatter(W,H,W/6.5,13,(x,y,r)=>{const a=(.16+r()*.2)*(dk?1:1.3),s=u*(2.2+r()*2.2);if(r()<.45){c.fillStyle=`rgba(${sw},${a})`;c.beginPath();c.arc(x,y,u*.7,0,7);c.fill();return}   // v41 눈송이(여섯 갈래) + 눈 점
+    c.strokeStyle=`rgba(${sw},${a})`;c.lineWidth=u*.45;const o=r();for(let q=0;q<6;q++){const t=o+q*Math.PI/3,mx=x+Math.cos(t)*s*.6,my=y+Math.sin(t)*s*.6;c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(t)*s,y+Math.sin(t)*s);[.6,-.6].forEach(d=>{c.moveTo(mx,my);c.lineTo(mx+Math.cos(t+d)*s*.32,my+Math.sin(t+d)*s*.32)});c.stroke()}})}
+  if(b.p==='크라프트지'){blotP(c,W,H,30,.07,3,dc);blotP(c,W,H,90,.05,5,dc);const r=rnd(31);c.lineCap='round';for(let q=0;q<900;q++){const x=r()*W,y=r()*H,L=u*(1.5+r()*6),t=r()*6.3,w=r()<.5;c.strokeStyle=w?`rgba(255,245,225,${.08+r()*.1})`:`rgba(${dc.join(',')},${.07+r()*.08})`;c.lineWidth=u*(.25+r()*.35);c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(t)*L,y+Math.sin(t)*L);c.stroke()}grainP(c,W,H,.05,9,dc)}   // v41 갈색 종이 결 + 섬유
 }
 let BGK='',BGCV=null;
 function bgCanvas(W,H){const b=S.bg,k=[W,H,b.t,b.c,b.g,b.p,b.hex,b.hx].join();if(k!==BGK){BGCV=document.createElement('canvas');BGCV.width=W;BGCV.height=H;paintBg(BGCV.getContext('2d'),W,H,b);BGK=k}return BGCV}
@@ -1635,6 +1646,7 @@ function render(ctx,W,H,pv){const u=W/300,ov=pv===true;ctx.clearRect(0,0,W,H);
     if(c.t==='circ'){ctx.strokeStyle=ring;ctx.lineWidth=W*.014;path(ctx,c);ctx.stroke()}
   });
   if(S.flt.k!=='none'&&FP[S.flt.k]&&!(pv&&(drag||pin))){ctx.save();ctx.setTransform(1,0,0,1,0,0);effects(ctx.canvas,S.flt.k,fstr(),S.flt.ds);ctx.restore()}
+  const PUSH=mbPush(ctx,W,H);try{
   drawShapes(ctx,W,H);
   const drawIt=it=>{if(it.hd)return;const a=artOf(it);if(!a)return;const b=ibox(it,W,H),nw=a.naturalWidth||a.width,nh=a.naturalHeight||a.height,f=b.hw*2/a._cw,o2=a._o*f,fy=(it.sx||it.sy)?b.hh*2/Math.max(1,nh-2*a._o):f,o2y=a._o*fy;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.r);if(it.fx||it.fy)ctx.scale(it.fx?-1:1,it.fy?-1:1);if(it.op!=null&&it.op<1)ctx.globalAlpha=it.op;   // v27 좌우 뒤집기·투명도
     {const sd=isdOf(it);if(sd===1){ctx.shadowColor='rgba(0,0,0,.22)';ctx.shadowBlur=W*.015}else if(sd===2){ctx.shadowColor='rgba(40,20,30,.34)';ctx.shadowBlur=W*.03;ctx.shadowOffsetY=W*.012}}ctx.drawImage(a,-b.hw-o2,-b.hh-o2y,nw*f,nh*fy);ctx.restore()};
@@ -1643,8 +1655,8 @@ function render(ctx,W,H,pv){const u=W/300,ov=pv===true;ctx.clearRect(0,0,W,H);
   const drawTx=(t,ti)=>{t._b=null;if(t.hd){t._c=null;return}const ed=S.editing&&S.tsel===ti;if(!t.s.trim()&&!ed)return;
     const f=FONTS[t.f],maxW=W*(t.bw||.83);let px=t.size*W/300,lh,sp,LL,th;
     // 글씨 자동 맞춤: 상자 높이(bh)가 정해져 있으면 넘칠 때 글씨를 줄임 (템플릿용)
-    for(let k=0;k<40;k++){lh=px*lhOf(t);sp=(t.ls||0)*px;ctx.font=fnt(f,px);LL=[];t.s.split('\n').forEach(pp=>wrap(ctx,pp,maxW,sp).forEach(l=>LL.push(l)));th=LL.length*lh;if(!t.bh||th<=t.bh*H||px<=8*W/300)break;px*=.95}
-    if(t.bal&&LL.length>1&&!t.s.includes('\n'))LL=balLines(ctx,t,maxW,sp,LL);   // v24 줄 고르게 나누기(한 문단일 때만, 줄 수는 그대로)
+    for(let k=0;k<40;k++){lh=px*lhOf(t);sp=(t.ls||0)*px;ctx.font=fnt(f,px);LL=[];t.s.split('\n').forEach(pp=>(t.mb?mbWrap:wrap)(ctx,pp,maxW,sp).forEach(l=>LL.push(l)));th=LL.length*lh;if(!t.bh||th<=(t.mb?(t._mx||t.bh*H):t.bh*H)||px<=8*W/300)break;px*=.95}
+    if(t.bal&&!t.mb&&LL.length>1&&!t.s.includes('\n'))LL=balLines(ctx,t,maxW,sp,LL);   // v24 줄 고르게 나누기(한 문단일 때만, 줄 수는 그대로)
     let wm=px;LL.forEach(l=>wm=Math.max(wm,mw(ctx,l,sp)));if(t.al==='justify'||t.bw)wm=maxW;
     const bx=Math.max(W*.02,Math.min(t.cx*W-wm/2,W*.98-wm)),top=t.va==='top'&&t.bh?t.cy*H-t.bh*H/2:Math.max(H*.02,Math.min((t.vb!=null?t.vb*H-th:t.cy*H-th/2),H*.98-th));if(t.vb!=null)t.cy=(top+th/2)/H;   // v24 vb = 글씨 덩어리의 아래 끝(길어지면 위로 자람)
    
@@ -1652,7 +1664,7 @@ function render(ctx,W,H,pv){const u=W/300,ov=pv===true;ctx.clearRect(0,0,W,H);
     ctx.save();if(rr){ctx.translate(cc.x,cc.y);ctx.rotate(rr);ctx.translate(-cc.x,-cc.y)}
     ctx.fillStyle=t.col;ctx.textBaseline='top';const sd=SHD[t.sh===true?1:(t.sh||0)];if(sd){ctx.shadowColor=sd[0];ctx.shadowBlur=px*sd[1];ctx.shadowOffsetY=px*sd[2]}
     const pass=st=>LL.forEach((l,i)=>{const y=top+i*lh+(lh-px)/2,ch=[...l.trim()];
-      if(t.vn){const RN=vruns(l),ff=ctx.font,nf=`600 ${px*.6}px Pret`,g=px*.12;let w=0;RN.forEach(([q,n])=>{ctx.font=n?nf:ff;for(const c of q)w+=ctx.measureText(c).width+sp;if(n)w+=g});w-=sp;ctx.textAlign='left';
+      if(t.vn&&al!=='justify'){const RN=vruns(l),ff=ctx.font,nf=`600 ${px*.6}px Pret`,g=px*.12;let w=0;RN.forEach(([q,n])=>{ctx.font=n?nf:ff;for(const c of q)w+=ctx.measureText(c).width+sp;if(n)w+=g});w-=sp;ctx.textAlign='left';
         let xx=al==='center'?bx+(wm-w)/2:al==='right'?bx+wm-w:bx;const fs=ctx.fillStyle;RN.forEach(([q,n])=>{ctx.font=n?nf:ff;if(n&&!st)ctx.fillStyle=t.vn;for(const c of q){st?ctx.strokeText(c,xx,y+(n?px*.04:0)):ctx.fillText(c,xx,y+(n?px*.04:0));xx+=ctx.measureText(c).width+sp}if(n){xx+=g;ctx.fillStyle=fs}});ctx.font=ff;return}
       if(al==='justify'&&ch.length>1){ctx.textAlign='left';const sw=ch.reduce((a,w)=>a+ctx.measureText(w).width,0),g=(wm-sw)/(ch.length-1);let xx=bx;ch.forEach(w=>{st?ctx.strokeText(w,xx,y):ctx.fillText(w,xx,y);xx+=ctx.measureText(w).width+g})}
       else spText(ctx,l,x,y,al,sp,st)});
@@ -1661,6 +1673,7 @@ function render(ctx,W,H,pv){const u=W/300,ov=pv===true;ctx.clearRect(0,0,W,H);
   // 꾸미기
   // v26 글씨·꾸미기를 한 줄 순서(z)로. 고치는 중인 글씨는 맨 위에
   {let edT=null;zlist().forEach(o=>{if(o.t){if(S.editing&&S.tsel===o.i)edT=o;else drawTx(o.t,o.i)}else drawIt(o.it)});if(edT)drawTx(edT.t,edT.i)}
+  }finally{PUSH()}
   if(ov&&!S.editing)drawSel(ctx,W,H);
 }
 /* 템플릿 도형: 글씨 아래에 깔림, 누를 수 없음 */
@@ -1674,6 +1687,33 @@ function drawShapes(ctx,W,H){(S.shapes||[]).forEach(s=>{ctx.save();ctx.globalAlp
   ctx.restore()})}
 /* 절 번호: 줄 처음이나 빈칸 뒤의 숫자+빈칸을 작은 색 숫자로 */
 // v24 줄 고르게: 같은 줄 수가 되는 가장 좁은 폭을 찾아 다시 나눔 (글·크기·폭이 같으면 저장해 둔 것 사용)
+/* v41 뜻대로 줄바꿈: 띄어쓰기 단위로 끊되, '~고·~며·~요·~라·~니' 처럼 말이 끝나는 자리에서 끊는 것을 고름.
+   한 낱말이 칸보다 길면 예전 wrap 그대로. 계산이 무거워 결과를 기억해 둠 */
+const MBC=/[고며니나요되면서도라와,.;:!?]$/,MBW=/[을를이가은는에께]$/,MBK=new Map();if(document.fonts)document.fonts.addEventListener('loadingdone',()=>MBK.clear());
+function mbWrap(ctx,text,maxW,sp=0){const W0=text.split(/\s+/).filter(Boolean);if(!W0.length)return[''];
+  const key=[ctx.font,maxW,sp,text].join('|');if(MBK.has(key))return MBK.get(key);
+  if(W0.some(w=>mw(ctx,w,sp)>maxW))return wrap(ctx,text,maxW,sp);
+  const n=W0.length,B=Array(n+1).fill(1e9),P=Array(n+1).fill(0);B[0]=0;
+  for(let j=1;j<=n;j++)for(let i=j-1;i>=0;i--){const w=mw(ctx,W0.slice(i,j).join(' '),sp);if(w>maxW)break;
+    const sl=(maxW-w)/maxW,c=j===n?(sl>.75&&i>0?.6:0):sl*sl*.8+(MBC.test(W0[j-1])?0:MBW.test(W0[j-1])?1.2:3);if(B[i]+c<B[j]){B[j]=B[i]+c;P[j]=i}}
+  const L=[];for(let j=n;j>0;j=P[j])L.unshift(W0.slice(P[j],j).join(' '));if(MBK.size>300)MBK.clear();MBK.set(key,L);return L}
+/* v41 본문(mb)이 상자보다 커지면 위·아래 이웃(글씨·선: 십자가처럼 세로선도)을 넘친 만큼 밀어냄. 저장값은 안 바뀜(돌려주는 함수로 되돌림) */
+function mbLayout(ctx,t,W,H){const f=FONTS[t.f],maxW=W*(t.bw||.83),px=t.size*W/300,lh=px*lhOf(t),sp=(t.ls||0)*px;ctx.save();ctx.font=fnt(f,px);let n=0;t.s.split('\n').forEach(pp=>n+=mbWrap(ctx,pp,maxW,sp).length);ctx.restore();return n*lh}
+/* 최대 높이: 상자의 1.6배, 그리고 밀린 이웃이 카드 가장자리(4%)를 넘지 않을 만큼 */
+function mbMax(m,H){const mc=(m.vb!=null?m.vb-m.bh/2:m.cy);let up=1,dn=1,eT=.06,eB=.94;(S.shapes||[]).forEach(s=>{if((s.t==='rect'||s.t==='arch')&&s.w>.5){eT=Math.max(eT,s.y+.035);eB=Math.min(eB,s.y+s.h-.035)}});
+  S.texts.forEach(o=>{if(o===m||o.hd)return;const y=o.vb!=null?o.vb:o.cy;if(y<mc)up=Math.min(up,y-eT);else dn=Math.min(dn,eB-y)});
+  (S.shapes||[]).forEach(s=>{if(s.t!=='line')return;const y0=Math.min(s.y1,s.y2),y1=Math.max(s.y1,s.y2);if((y0+y1)/2<mc)up=Math.min(up,y0-eT+.02);else dn=Math.min(dn,eB+.02-y1)});
+  up=Math.max(0,up);dn=Math.max(0,dn);const ov=m.vb!=null?up:m.va==='top'?dn:2*Math.min(up,dn);return Math.min(m.bh*1.6,m.bh+ov)*H}
+function mbPush(ctx,W,H){const m=S.texts.find(x=>x.mb&&x.bh&&!x.hd&&x.s.trim());if(!m)return()=>{};
+  m._mx=mbMax(m,H);const ov=Math.min(mbLayout(ctx,m,W,H),m._mx)-m.bh*H;if(ov<=0)return()=>{};
+  const up=m.vb!=null?ov:m.va==='top'?0:ov/2,dn=ov-up,mc=(m.vb!=null?m.vb-m.bh/2:m.cy),back=[];
+  const mv=(o,k,y)=>{const d=(y<mc?-up:dn)/H;if(!d)return;back.push([o,k,o[k]]);o[k]+=d};
+  S.texts.forEach(o=>{if(o===m||o.hd)return;if(o.vb!=null){back.push([o,'cy',o.cy]);mv(o,'vb',o.vb)}else mv(o,'cy',o.cy)});
+  (S.shapes||[]).forEach(s=>{if(s.t==='line'){const y=(s.y1+s.y2)/2,d=(y<mc?-up:dn)/H;if(d){back.push([s,'y1',s.y1],[s,'y2',s.y2]);s.y1+=d;s.y2+=d}}});
+  return()=>back.reverse().forEach(([o,k,v])=>o[k]=v)}
+/* v41 말씀을 붙이면 상자를 꽉 채우는 크기로 (조금 넘쳐도 됨: 이웃이 밀려남) */
+function mbFit(t){const [W,H]=SZ(),c=document.createElement('canvas').getContext('2d');let s=t.size*1.15;
+  for(let k=0;k<30;k++){t.size=s;if(mbLayout(c,t,W,H)<=t.bh*H*1.1||s<4)break;s*=.95}}
 function balLines(ctx,t,maxW,sp,LL){const key=[t.s,ctx.font,Math.round(maxW),sp].join('|');if(t._bk===key)return t._bl;let lo=maxW*.3,hi=maxW;for(let k=0;k<14;k++){const m=(lo+hi)/2;if(wrap(ctx,t.s,m,sp).length<=LL.length)hi=m;else lo=m}const out=wrap(ctx,t.s,hi,sp);t._bk=key;t._bl=out.length===LL.length?out:LL;return t._bl}
 function vruns(l){const o=[];let last=0,m;const re=/(^|\s)(\d{1,3}) (?=\S)/g;while((m=re.exec(l))){const st=m.index+m[1].length;if(st>last)o.push([l.slice(last,st),0]);o.push([m[2],1]);last=st+m[2].length+1;re.lastIndex=last}if(last<l.length)o.push([l.slice(last),0]);return o}
 function handle(ctx,x,y,ch,u,rr){ctx.beginPath();ctx.arc(x,y,(rr||10)*u,0,7);ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle='#C9577A';ctx.lineWidth=1.2*u;ctx.stroke();ctx.fillStyle='#C9577A';ctx.font=`600 ${10*u}px Pret`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(ch,x,y+.5*u)}
@@ -2023,11 +2063,11 @@ function zmove(o,A){const L=zlist(),k=L.findIndex(e=>(e.t||e.it)===o),n=L.length
 // 칸 안 순서: 새 구분선·도구(first)를 앞에
 /* ---------- v1.8 꾸미기 시트: 검색 · 최근 쓴 것 · 칸마다 한 줄 + 모두 보기(5칸) ----------
    k: 0 닫힘, 1 절반(카드는 시트 위로 작아짐), 2 전체. 폰 뒤로 버튼: 모두 보기 → 목록 → 닫힘 (history.state.sh) */
-const SH=(()=>{const G=[['ic','아이콘'],['heart','하트'],['shape','모양'],['deco','선·구분선'],['tool','종이·테이프'],['frm','프레임'],['flower','꽃·식물'],['sky','하늘·풍경'],['animal','동물'],['face','얼굴'],['people','사람'],['bible','믿음'],['props','소품'],['season','기념일'],['xmas','성탄·겨울'],['curve','둥근 글씨'],['label','라벨'],['word','단어'],['verse','말씀 텍스트']];
+const SH=(()=>{const G=[['ic','아이콘'],['heart','하트'],['shape','모양'],['deco','선·구분선'],['tool','종이·테이프'],['frm','프레임'],['flower','꽃·식물'],['sky','하늘·풍경'],['animal','동물'],['face','얼굴'],['people','사람'],['bible','믿음'],['props','소품'],['season','기념일'],['xmas','성탄·겨울'],['curve','둥근 글씨'],['label','라벨'],['word','단어'],['verse','말씀 텍스트'],['book','성경 66권']];
   const RK='ttukttak-card-recentstk',o={k:0,view:null};let qt=0;
   const HIC=[3,4,5,6];   // v34 아이콘 하트(heart·heart-filled·heart-handshake·message-heart)는 하트 칸으로
-  const keys=g=>g==='ic'?D.icons.map((t,i)=>t.del||HIC.includes(i)?null:'i'+i).filter(Boolean).concat(catOrder('ic').map(i=>'s'+i)):g==='heart'?catOrder('heart').map(i=>'s'+i).concat(HIC.filter(i=>D.icons[i]&&!D.icons[i].del).map(i=>'i'+i)):g==='verse'?TXS.map((t,i)=>t.g==='word'&&t.vs?'l'+i:null).filter(Boolean):['curve','label','word'].includes(g)?TXS.map((t,i)=>t.g===g&&!t.vs?'l'+i:null).filter(Boolean):catOrder(g).map(i=>'s'+i);
-  const catOf=k=>{const i=+k.slice(1);return k[0]==='i'?(HIC.includes(i)?'heart':'ic'):k[0]==='l'?(TXS[i].vs?'verse':TXS[i].g):STK[i].cat};
+  const keys=g=>g==='ic'?D.icons.map((t,i)=>t.del||HIC.includes(i)?null:'i'+i).filter(Boolean).concat(catOrder('ic').map(i=>'s'+i)):g==='heart'?catOrder('heart').map(i=>'s'+i).concat(HIC.filter(i=>D.icons[i]&&!D.icons[i].del).map(i=>'i'+i)):g==='verse'||g==='book'?TXS.map((t,i)=>t.g==='word'&&t.vs&&!t.bk===(g==='verse')?'l'+i:null).filter(Boolean):['curve','label','word'].includes(g)?TXS.map((t,i)=>t.g===g&&!t.vs?'l'+i:null).filter(Boolean):catOrder(g).map(i=>'s'+i);
+  const catOf=k=>{const i=+k.slice(1);return k[0]==='i'?(HIC.includes(i)?'heart':'ic'):k[0]==='l'?(TXS[i].bk?'book':TXS[i].vs?'verse':TXS[i].g):STK[i].cat};
   const styOf=k=>k[0]==='i'?'선 그림':k[0]==='l'?'':STK[+k.slice(1)].sty||'';
   const KO={"bible": "성경", "cross": "십자가", "building-church": "교회", "heart": "하트", "heart-filled": "채운 하트", "heart-handshake": "하트 악수", "message-heart": "하트 말풍선", "crown": "왕관", "sparkles": "반짝이", "book": "책", "notes": "메모 노트", "sunrise": "해돋이", "sun": "해", "moon": "달", "seedling": "새싹", "fish": "물고기", "music": "음표 음악", "flower": "꽃", "plant": "화분 식물", "plant-2": "식물 화분", "leaf": "잎", "clover": "클로버", "butterfly": "나비", "feather": "깃털", "cherry": "체리", "cloud": "구름", "rainbow": "무지개", "pinned": "압정", "bookmark": "책갈피", "dove": "비둘기", "Merry Christmas": "메리 크리스마스 영문"};   // v35 영어 이름 → 한글도 (검색용)
   const ko=n=>KO[n]?KO[n]+' '+n:n;
@@ -2321,8 +2361,8 @@ function pvParse(txt){const L=String(txt||'').replace(/\r/g,'').split('\n').map(
 function pvNums(vs){const n=[...new Set(vs.map(v=>v[0]))].sort((a,b)=>a-b),o=[];for(let i=0;i<n.length;i++){let j=i;while(j+1<n.length&&n[j+1]===n[j]+1)j++;o.push(j>i?n[i]+'-'+n[j]:''+n[i]);i=j}return o.join(', ')}
 function pvRef(G){const o=[];G.forEach((g,i)=>{const s=g.ch+':'+pvNums(g.vs);if(i&&G[i-1].book===g.book)o[o.length-1]+=', '+s;else o.push(g.book+' '+s)});return o.join(' · ')}
 function pvFill(G,raw){const T=S.texts,main=T.find(t=>t.ro==='main');if(!main)return;
-  if(!G){main.s=(S.tpl.pvRaw?main.s+'\n':'')+String(raw).trim();S.tpl.pvRaw=1}
-  else{main.s=G.flatMap(g=>g.vs.map(v=>v[1])).join(' ');const r=T.find(t=>t.ro==='ref');if(r)r.s=pvRef(G);const e=T.find(t=>t.ro==='en'),en=BOOKEN[G[0].book];if(e&&en)e.s=en.toUpperCase()+' '+G[0].ch;S.tpl.pv=G;S.tpl.pvRaw=0}
+  if(!G){main.s=(S.tpl.pvRaw?main.s+'\n':'')+String(raw).trim();S.tpl.pvRaw=1;if(main.mb){main.mb=0;if(main._s0)main.size=main._s0}}
+  else{const V=G.flatMap(g=>g.vs),num=main.al==='left'&&V.length>1,r=T.find(t=>t.ro==='ref');const many=V.length>6;main.s=V.map(v=>(num?v[0]+' ':'')+v[1]).join(many?' ':num?'\n\n':'\n');main.mb=1;if(num&&!main.vn)main.vn=(r&&r.col)||main.col;if(main.bh){main.size=main._s0||(main._s0=main.size);mbFit(main)}if(r)r.s=pvRef(G);const e=T.find(t=>t.ro==='en'),en=BOOKEN[G[0].book];if(e&&en)e.s=en.toUpperCase()+' '+G[0].ch;S.tpl.pv=G;S.tpl.pvRaw=0}
   S.tsel=null;S.editing=false;panel();draw();toast('말씀을 넣었어요')}
 function pvApply(txt){const g=pvParse(txt),old=S.tpl&&S.tpl.pv;if(!g){pvFill(null,txt);return}
   if(!old||!old.length){pvFill([g]);return}
@@ -2335,7 +2375,7 @@ $('pvb').onclick=async()=>{if(S.editing)closeEd();let txt='';try{if(navigator.cl
   if(txt&&pvParse(txt))pvApply(txt);else pvBox(txt)};
 
 /* ========== 앱(PWA): 설치 · 업데이트 · 자동 저장 · 최근 작업 ========== */
-const APP_V='39',NOTES="카카오톡에서 열어도 바로 설치할 수 있어요\n· 카카오톡에서 주소를 누르면 크롬(안드로이드)·사파리(아이폰)로 바로 넘어가요\n· 넘어간 화면에서 홈 화면에 설치하면 돼요",LSK='ttukttak-card';
+const APP_V='41',NOTES="말씀 카드가 더 예뻐졌어요\n· 말씀이 뜻이 끝나는 자리에서 줄이 나뉘어요\n· 말씀 템플릿에서도 글씨를 더 크게 키울 수 있어요\n· 말씀 텍스트 28개와 성경 66권 영어 이름이 늘었어요\n· 배경 무늬 3개 추가: 잔별 · 눈송이 · 크라프트지",LSK='ttukttak-card';
 document.addEventListener('DOMContentLoaded',()=>{const v=document.getElementById('verL');if(v)v.textContent='뚝딱카드 v'+APP_V});
 const UA=navigator.userAgent,isIOS=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),isSamsung=/SamsungBrowser/i.test(UA);
 const inApp=/KAKAOTALK|NAVER\(|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|BAND\/|everytimeApp|KAKAOSTORY/i.test(UA)||(isIOS&&/CriOS|FxiOS|EdgiOS/.test(UA));
