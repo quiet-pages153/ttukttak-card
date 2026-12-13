@@ -2667,7 +2667,7 @@ $('pvb').onclick=async()=>{if(S.editing)closeEd();let txt='';try{if(navigator.cl
   if(txt&&pvParse(txt))pvApply(txt);else pvBox(txt)};
 
 /* ========== 앱(PWA): 설치 · 업데이트 · 자동 저장 · 최근 작업 ========== */
-const APP_V='47',NOTES="말씀 엽서 템플릿이 생겼어요\n· 템플릿에 말씀 엽서(5:7) 20장을 새로 넣었어요\n· 명화 액자·풍경 띠·수채 꽃·언덕 그림 네 가지 느낌이에요",LSK='ttukttak-card';
+const APP_V='48',NOTES="말씀 엽서 템플릿이 생겼어요\n· 템플릿 맨 앞에 말씀 엽서(5:7) 11장을 넣었어요\n· 명화·수채 꽃·언덕 그림 느낌이에요\n· 초대장·성탄 카드는 새 그림으로 다시 만들 때까지 잠시 쉬어요",LSK='ttukttak-card';
 document.addEventListener('DOMContentLoaded',()=>{const v=document.getElementById('verL');if(v)v.textContent='뚝딱카드 v'+APP_V});
 const UA=navigator.userAgent,isIOS=/iPhone|iPad|iPod/.test(UA)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),isSamsung=/SamsungBrowser/i.test(UA);
 const inApp=/KAKAOTALK|NAVER\(|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|BAND\/|everytimeApp|KAKAOSTORY/i.test(UA)||(isIOS&&/CriOS|FxiOS|EdgiOS/.test(UA));
